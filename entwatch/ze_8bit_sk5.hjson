@@ -4,7 +4,7 @@
   items: [
     {
       name: "Stopper Magic"
-      short: "Stopper"
+      short: "Stopper
       hammerid: 431326
       targetname: "Weapon_Stopper_zepickup_cs_elite"
       color: "FF0000"
