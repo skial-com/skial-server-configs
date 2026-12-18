@@ -3,7 +3,7 @@
 // set generated: false to keep hand edits from being overwritten
 {
   generated: true
-  items: [
+  items: [ oops: {
     {
       name: "Stopper Magic"
       short: "Stopper"

@@ -11,7 +11,7 @@
       targetname: "magia_gravedad_zepickup_cs_elite"
       color: "303030"
       buttons: [
-        { type: 1, mode: 1, hammerid: 1587, targetname: "magia_gravedad_button", cooldown: 55 }
+        { type: 7, mode: 2, hammerid: 1587, targetname: "magia_gravedad_button", cooldown: 55 }
       ]
     }
     {
