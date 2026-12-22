@@ -803,5 +803,9 @@
   ze_potc_v4s_tf2: {
 	 rounds: 3
   }
-
+  
+  ze_obj_rescape_sk4: {
+   rounds: 1
+  }
+  
 }
