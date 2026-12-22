@@ -807,5 +807,9 @@
   ze_obj_rescape_sk4: {
    rounds: 1
   }
-  
+
+  ze_helium_a1_a: {
+   rounds: 1
+  }
+
 }
